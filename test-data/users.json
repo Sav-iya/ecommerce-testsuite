@@ -1,0 +1,19 @@
+{
+
+  "validUser": {
+
+    "email": "9922saviyathakur@gmail.com",
+
+    "password": "Testing@123"
+
+  },
+
+  "invalidUser": {
+
+    "email": "9121saviyathakur@gmail.com",
+
+    "password": "Testing@159"
+
+  }
+
+}
